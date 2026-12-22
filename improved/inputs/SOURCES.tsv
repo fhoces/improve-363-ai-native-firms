@@ -1,0 +1,2 @@
+file	address	date_fetched	sha256	commit	note
+yc_all_c88ff492.json	https://raw.githubusercontent.com/yc-oss/api/c88ff4927c973f5792a9eeb2468eb63946025e4a/companies/all.json	2026-12-18	f20b990a673a38b0a55a9c9d68af731413127551e73970c83d5ef6f87791c063	c88ff4927c973f5792a9eeb2468eb63946025e4a	yc-oss/api daily snapshot of 2025-04-17 (commit date 2025-04-17T00:54:57Z); repository states no licence

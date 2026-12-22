@@ -1,0 +1,14 @@
+AI firms | exact 861 | word 990 | paper 990 | firms 2891, paper 2,891
+share of AI firms by batch, percent | exact | word | Figure 1, Panel A (measured)
+W20 | 14.0 | 17.5 | 18.1
+S20 | 11.1 | 12.5 | 12.8
+W21 | 13.7 | 16.1 | 15.2
+S21 | 15.3 | 18.7 | 18.8
+W22 | 19.8 | 22.1 | 21.1
+S22 | 30.8 | 34.2 | 33.5
+W23 | 37.8 | 48.7 | 48.1
+S23 | 51.6 | 58.0 | 57.3
+W24 | 54.0 | 57.9 | 56.9
+S24 | 58.1 | 65.2 | 64.7
+F24 | 51.6 | 60.0 | 60.7
+largest gap to Figure 1, points | exact 10.3 | word 1.0

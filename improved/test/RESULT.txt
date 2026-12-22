@@ -1,0 +1,20 @@
+Execution test on made-up files (header 'MADE UP, FOR EXECUTION ONLY'). Results as passed or failed only.
+passed: the three scripts finish without error
+passed: merge keeps exactly the made-up firms with a PitchBook line and a group (url normalization works)
+passed: zero imputed exactly for firms with no worker
+passed: counts exclude positions ended before and started after January 2025
+passed: planted log effect inside the 95 percent interval of the log column
+passed: log column uses only firms with employees above zero
+passed: levels column uses every merged firm
+passed: poisson column has the same sign as the planted effect
+passed: tag rule 'exact' (default) counts only the two tags of the paper
+passed: tag rule 'word' adds tags with the word AI and not Email or Retail
+passed: a second run of 01 replaces its lines in checks.txt
+passed: two startups on one shared host are not merged to the host's own company
+passed: switch --norm hostpath keeps the path
+passed: every roster firm lost in the merge is counted
+passed: a worker with two positions counts once
+passed: switch --ref-end moves the window
+passed: log column and its HC1 error equal a computation by hand
+passed: Poisson column drops a cell with one firm
+passed: switches --outcome and --industry reach the regression

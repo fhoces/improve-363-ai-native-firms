@@ -1,0 +1,6 @@
+__pycache__/
+*.pdf
+*.zip
+improved/inputs/yc_all_*.json
+improved/out/yc_roster.csv
+improved/test/madeup_*

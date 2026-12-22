@@ -1,0 +1,11 @@
+roster firms, batches W20 to F24 | ours 2891 | paper 2,891 (PDF p. 9, Table A3) | match
+roster AI-tagged firms | ours 861 (29.8 percent) | paper 990 (34.2 percent, PDF p. 10) | miss (diagnostic, no tuning)
+roster non-AI firms | ours 2030 | paper 1,901 (PDF p. 10) | miss
+PitchBook merge with non-missing IndustryGroup | not run (PitchBook commercial) | paper 2,786 (Table A3) | code only, tested on made-up files
+Revelio workforce sample, at least one employee | not run (Revelio commercial) | paper 2,233 (Table A3) | code only
+Table 2 column (1) levels | not run | paper -8.074 (1.909), non-AI mean 33.78, N 2,786 | code only
+Table 2 column (2) log, MAIN OUTPUT | not run | paper -0.282 (0.052), N 2,233; exp(b)-1 = -0.246 | code only; match rule: exp(b) within 4 percent of 0.754 (b from -0.323 to -0.243)
+Table 2 column (3) Poisson | not run | paper -0.480 (0.104), N 2,771 | code only
+Table A4 columns (1) and (2), YC self-reported team size | not run (needs PitchBook groups; a YC-industry version waits on the project lead's ruling) | paper -5.714 (2.746) N 2,786; -0.147 (0.041) N 2,730 | code only
+roster diagnostic, late commit 0d42fd7a (2026-05-31), same tag rule | ours 2,881 firms, 958 AI-tagged | paper 2,891 and 990 | both miss; not used (the pinned commit matches the firm count)
+roster AI-tagged firms, any tag with the word AI (--tags word, second check of 21 December 2026) | ours 990 of 2,891 | paper 990 | match, but not the default: found by trying other rules after the miss; see out/ai_tag_rule.txt
