@@ -5,8 +5,8 @@
 | Study | AI-Native Firms |
 | Authors | Hyunjin Kim and Rembrand Koning, 2026 |
 | Version used | INSEAD Working Paper 2026/46/STR, June 9, 2026, https://www.insead.edu/faculty-research/publications/working-papers/ai-native-firms. The Harvard Business School edition (Working Paper 26-090, same date) prints the same numbers |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written by the census project, not run on the authors' data; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written by the census project, not run on the authors' data; mark "our code" |
 | Date | 18 December 2026 (searches, code, checks); 21 December 2026 (second check, corrections, this report) |
 | Done by | Claude Opus 5.5 (searches, plan and code) and Claude Opus 5.6 (second check, corrections, report), under the census project's improvement protocol |
 | Cost | 7.98 dollars at API list prices: 6.39 for the plan, code and checks of 18 December and 1.59 for the second check of 21 December |
@@ -15,7 +15,7 @@
 The paper compares startups that tag themselves as AI with other startups of the same cohort and industry, and finds
 that they are 25 percent smaller (Table 2, column 2: -0.282 in logs, standard error 0.052, 2,233 firms). The authors
 published no code and no data. This work adds Python code from the public list of Y Combinator startups to that table,
-which moves the study from 3 to 4 of 7: code now exists, but the regression cannot be run without two commercial
+which moves the study from 2 to 3 of 6: code now exists, but the regression cannot be run without two commercial
 databases.
 
 ## 2. What the authors published
